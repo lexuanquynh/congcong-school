@@ -1,5 +1,7 @@
 ![聪聪学堂 · 学习，从好奇心开始。小学全科，免费开源。](docs/banner.svg)
 
+> 🌐 语言 / Ngôn ngữ: **中文** · [Tiếng Việt (README.vi.md)](README.vi.md)
+
 **在线体验：[聪聪学堂](https://d3nmsqi4n72idj.cloudfront.net/)** · 支持电脑和手机浏览器，无需安装。
 
 <details>
